@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: kyc-service
+  datasource:
+    url: jdbc:h2:mem:kycdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: password
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+  h2:
+    console:
+      enabled: true
+
+metamap:
+  api-url: https://api.getmati.com
+  client-id: ${METAMAP_CLIENT_ID:your_client_id}
+  client-secret: ${METAMAP_CLIENT_SECRET:your_client_secret}
+  webhook-secret: ${METAMAP_WEBHOOK_SECRET:your_webhook_secret}
+  flow-id: ${METAMAP_FLOW_ID:your_flow_id}
